@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | V-PASS PRO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-login-page">
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">V</div>
+                <span>Visitor Pass</span>
+            </a>
+            <div class="nav-actions">
+                <a href="index.html" class="btn-nav">Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="form-container fade-in">
+        <h2>Admin Login</h2>
+        <form action="admin_auth.php" method="POST">
+            <div class="form-group">
+                <label>Username</label>
+                <input type="text" name="user" placeholder="Enter username" required>
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" name="pass" placeholder="Enter password" required>
+            </div>
+            <button type="submit" class="btn btn-main">Login</button>
+        </form>
+        
+        <div style="text-align: center; margin-top: 20px;">
+            <a href="javascript:void(0)" class="forget-link" onclick="toggleModal(true)">Forget Password?</a>
+        </div>
+    </div>
+
+    <div id="forgetModal" class="modal-overlay">
+        <div class="modal-content animate-pop">
+            <span class="close-btn" onclick="toggleModal(false)">&times;</span>
+            <h3>Reset Password</h3>
+            <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 20px;">Enter your registered email to receive reset instructions.</p>
+            
+            <form action="forget_password_logic.php" method="POST">
+                <div class="form-group">
+                    <label>Admin Email</label>
+                    <input type="email" name="admin_email" placeholder="admin@example.com" required>
+                </div>
+                <button type="submit" class="btn btn-main" style="background: #0f172a;">Send Reset Link</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function toggleModal(show) {
+            const modal = document.getElementById('forgetModal');
+            modal.style.display = show ? 'flex' : 'none';
+        }
+    </script>
+</body>
+</html>

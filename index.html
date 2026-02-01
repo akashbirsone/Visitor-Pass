@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor Pass Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">V</div>
+                <span>Visitor Pass</span>
+            </a>
+
+            <div class="nav-actions">
+                <a href="admin-login.html" class="btn-nav">Admin Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content fade-in">
+            <h1>Secure & Smart Visitor Pass Management System</h1>
+            <p>Streamline your office security with our digital visitor tracking solution.</p>
+            <div class="btn-group">
+                <a href="visitor-register.html" class="btn btn-main">Create Visitor Pass</a>
+                <a href="admin-login.html" class="btn btn-alt">Admin Login</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding container">
+        <h2 style="text-align:center; margin-bottom:50px;  ">Our Features</h2>
+        <div class="grid-6">
+            <div class="feature-card">
+                <h3>Quick Registration</h3>
+                <p>Fast and paperless sign-up process.</p>
+            </div>
+            <div class="feature-card">
+                <h3>QR Code Based Entry</h3>
+                <p>Secure entry via unique QR codes.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Role Based Access</h3>
+                <p>Managed access for different user types.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Entry & Exit Tracking</h3>
+                <p>Real-time logs for every visitor.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Secure Admin Panel</h3>
+                <p>Complete control over visitor data.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Visitor Analytics</h3>
+                <p>Visual reports for better insights.</p>
+            </div>
+        </div>
+    </section>
+
+     <section class="how-it-works">
+    <div class="container">
+        <div class="section-title">
+            <h2>How It Works</h2>
+            <p>Simple 4-step process to manage your visitors</p>
+        </div>
+
+        <div class="steps-container">
+            <div class="step-item">
+                <div class="step-number">01</div>
+                <h4>Registration</h4>
+                <p>Visitor fills out the quick digital form with their basic details and purpose.</p>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number">02</div>
+                <h4>Approval</h4>
+                <p>Admin receives the request and approves it instantly through the secure panel.</p>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number">03</div>
+                <h4>QR Check-In</h4>
+                <p>The visitor receives a unique QR pass which is scanned at the security desk.</p>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number">04</div>
+                <h4>Mark Exit</h4>
+                <p>Once the visit is complete, the exit timestamp is recorded in the system.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <div class="fab-wrapper" id="fabMenu">
+        <div class="fab-list">
+            <a href="visitor-register.html">Create Visitor Pass</a>
+            <a href="entry-exit.php">Entry / Exit</a>
+            <a href="admin-login.html">Admin Panel</a>
+            <a href="reports.php">Reports</a>
+        </div>
+        <div class="fab-main" onclick="toggleFab()">+</div>
+    </div>
+
+    <footer style="padding: 40px 0; text-align: center; background: var(--dark); color: white;">
+        <p>&copy; 2026 Visitor Management System. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function toggleFab() {
+            document.getElementById('fabMenu').classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>
